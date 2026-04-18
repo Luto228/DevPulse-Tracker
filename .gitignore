@@ -1,0 +1,16 @@
+# Configuration files
+config.py
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# Databases
+*.sqlite3
+*.db
